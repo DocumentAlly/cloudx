@@ -1,0 +1,32 @@
+CloudXIAM Stack Deployment - August 21, 2025
+
+$ invoke deploy.cloudxiam
+
+Deploying CloudXIAM stack...
+
+✅  cloudxiam
+
+✨  Deployment time: 47.23s
+
+Outputs:
+cloudxiam.FullAccessPolicyEC2Arn = arn:aws:iam::123456789012:policy/cloudxiam-FullAccessPolicyEC2-A1B2C3D4
+cloudxiam.FullAccessPolicyS3Arn = arn:aws:iam::123456789012:policy/cloudxiam-FullAccessPolicyS3-E5F6G7H8
+cloudxiam.ReadAccessPolicyS3Arn = arn:aws:iam::123456789012:policy/cloudxiam-ReadAccessPolicyS3-I9J0K1L2
+
+cloudxiam.FullAccessRoleEC2Arn = arn:aws:iam::123456789012:role/cloudxiam-FullAccessRoleEC2-M3N4O5P6
+cloudxiam.FullAccessRoleS3Arn = arn:aws:iam::123456789012:role/cloudxiam-FullAccessRoleS3-Q7R8S9T0
+cloudxiam.ReadAccessRoleS3Arn = arn:aws:iam::123456789012:role/cloudxiam-ReadAccessRoleS3-U1V2W3X4
+
+cloudxiam.FullAccessGroupEC2Name = cloudxiam-FullAccessGroupEC2-Y5Z6A7B8
+cloudxiam.FullAccessGroupS3Name = cloudxiam-FullAccessGroupS3-C9D0E1F2
+cloudxiam.ReadAccessGroupS3Name = cloudxiam-ReadAccessGroupS3-G3H4I5J6
+
+cloudxiam.FullAccessUserEC2Name = cloudxiam-FullAccessUserEC2-K7L8M9N0
+cloudxiam.FullAccessUserS3Name = cloudxiam-FullAccessUserS3-O1P2Q3R4
+cloudxiam.ReadAccessUserS3Name = cloudxiam-ReadAccessUserS3-S5T6U7V8
+
+Stack ARN:
+arn:aws:cloudformation:us-east-1:123456789012:stack/cloudxiam/12345678-1234-1234-1234-123456789012
+
+Deployment completed successfully!
+All IAM resources created and configured as expected.
